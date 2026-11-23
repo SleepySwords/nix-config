@@ -12,5 +12,5 @@ in
   programs.home-manager.enable = true;
   home.stateVersion = "26.05";
 
-  home.packages = with pkgs; [ nixd nixfmt hello (local_neovim { inherit pkgs; }) ];
+  home.packages = with pkgs; [ nixd nixfmt hello (local_neovim { inherit pkgs; }) devenv ];
 }
