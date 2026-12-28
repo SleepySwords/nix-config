@@ -5,7 +5,7 @@ let
 in
 {
   imports = [
-    ((import ../modules/shared/dotfiles.nix) {})
+    ((import ../modules/shared/dotfiles.nix) { localEditing = true; })
   ];
 
   home.username = "ibby";

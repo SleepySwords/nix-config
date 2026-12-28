@@ -19,8 +19,9 @@ let
   zsh = map (x: "zsh/${x}") [
     ".zshrc"
     ".p10k.zsh"
+    "zsh/interactive.zsh"
   ];
-  configs = [ "nvim" ] ++ fish ++ zsh;
+  configs = [ "nvim" "tmux" "scripts" ] ++ fish ++ zsh;
   configMap = c: {
     source =
       if localEditing then
