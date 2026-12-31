@@ -21,7 +21,7 @@ let
     ".p10k.zsh"
     "zsh/interactive.zsh"
   ];
-  configs = [ "nvim" "tmux" "scripts" ] ++ fish ++ zsh;
+  configs = [ "nvim" "tmux" "scripts" "kitty" "ghostty" ] ++ fish ++ zsh;
   configMap = c: {
     source =
       if localEditing then
